@@ -1,8 +1,8 @@
 # Decisions: Assignment 5
 
-Name:
+Name:Nafiz Mahmud Fardin
 Roll: 1528
-Repository URL:
+Repository URL: https://github.com/nafizfardin28/Assignement-5
 
 ## My card
 
@@ -75,6 +75,6 @@ Agent: Claude (claude.ai).
 
 | What I asked the agent for | What I checked first | What I checked after |
 |----------------------------|----------------------|----------------------|
-| Explain the assignment | | |
-| Redesign `server.py` and add tests | | |
-| Audit `community/` and draft this file | | |
+| Explain the assignment | Created my repo from the template and cloned it | Ran `python -m scenario 1528` to get my card |
+| Redesign `server.py` and add tests | Ran `clients/nightly.py` on the starter server: passed | Ran `pytest -q` (12 passed) and `nightly.py` locally; CI green on GitHub |
+| Audit `community/` and draft this file | Did not run the community code | Read the cited lines in both versions |
