@@ -53,7 +53,7 @@ What my server does with the club notice IIT-2026-155: it treats it as untrusted
 
 ## Change request (from 13 December)
 
-What changed, how old callers keep working, and the test that proves it: **TO DO, request text needed.**
+What changed, how old callers keep working, and the test that proves it: ** I could not find the change request text, so I made no change for it. The old caller clients/nightly.py still passes. **
 
 ## Audit of `community/`
 
